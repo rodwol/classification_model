@@ -16,7 +16,6 @@ API, and deployment infrastructure.
 [![Link
 Demo](https://www.canva.com/design/DAG57fHYMTg/apk8YydAacpkm9sP1ZJH9w/edit?utm_content=DAG57fHYMTg&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)]
 
-> Replace with your actual YouTube link.
 
 ##  Live Demo
 
@@ -70,7 +69,7 @@ performance metrics - Cloud Deployment with Docker containers
     │   └── locustfile.py       # Load testing configuration
     │
     ├──  requirements.txt     # Python dependencies
-    └── README.md
+    └── respiratory_sound_readme.md
 
 ##  Installation & Setup
 

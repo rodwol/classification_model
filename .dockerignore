@@ -1,0 +1,10 @@
+models/
+data/
+checkpoints/
+logs/
+__pycache__/
+*.h5
+*.ckpt
+venv/
+*.mp3
+*.wav
